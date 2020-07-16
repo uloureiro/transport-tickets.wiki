@@ -1,5 +1,3 @@
-# Requirements Outline
-
 ## Application general purpose
 
 Sell transport tickets to one or more passengers, covering all available transport modes between a departure and an arrival point.
