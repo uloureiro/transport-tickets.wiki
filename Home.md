@@ -10,3 +10,9 @@ Navigate through the docs using the menu to the right.
 This application may serve the purpose to sell transport tickets to one or more passengers, covering all available transport modes between a departure and an arrival point.
 
 The impact that this project desires to achieve is to **leverage people access to transportation options**.
+
+## Table of contents
+- [MVP](https://github.com/uloureiro/transport-tickets/wiki/MVP)
+- [Requirements outline](https://github.com/uloureiro/transport-tickets/wiki/Requirements-outline)
+- [Definition of done](https://github.com/uloureiro/transport-tickets/wiki/Definition-of-done)
+
