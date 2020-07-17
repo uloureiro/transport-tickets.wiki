@@ -14,3 +14,7 @@
 ## Architecture
 - Architecture scheme
 - Continuous delivery
+
+## Backlog
+- [Project](https://github.com/uloureiro/transport-tickets/projects/1)
+- [Backlog items](https://github.com/uloureiro/transport-tickets/projects/1#column-10062280)
