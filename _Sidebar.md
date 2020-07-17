@@ -17,4 +17,4 @@
 
 ## Backlog
 - [Project](https://github.com/uloureiro/transport-tickets/projects/1)
-- [Backlog items](https://github.com/uloureiro/transport-tickets/projects/1#column-10062280)
+- [Backlog items](https://github.com/uloureiro/transport-tickets/labels/feature)
