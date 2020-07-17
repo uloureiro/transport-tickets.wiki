@@ -1,8 +1,4 @@
-## Application general purpose
-
-Sell transport tickets to one or more passengers, covering all available transport modes between a departure and an arrival point.
-
-## Desired behavior overview
+This outline describe the desired requirements up to a certain level of detail. The intent of this document is to give a broader overview about what is the long term state of the product. It has the requirements desired for the MVP and also additional requirements that will bring more value to the product on its future versions.
 
 ### Starting point
 * Search for a departure point
