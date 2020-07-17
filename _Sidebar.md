@@ -6,6 +6,7 @@
 - [Definition of done](https://github.com/uloureiro/transport-tickets/wiki/Definition-of-done)
 
 ## Technical stack
+- Requirements
 - Frontend
 - Backend
 - Infrastructure
