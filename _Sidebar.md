@@ -1,4 +1,5 @@
-**Table of contents**
+## Table of contents
+
 - [Home](https://github.com/uloureiro/transport-tickets/wiki)
 - [MVP](https://github.com/uloureiro/transport-tickets/wiki/MVP)
 - [Requirements outline](https://github.com/uloureiro/transport-tickets/wiki/Requirements-outline)
