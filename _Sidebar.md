@@ -13,7 +13,7 @@
 - [Continuous integration](https://github.com/uloureiro/transport-tickets/wiki/Continuous-integration)
 
 ## Architecture
-- Architecture scheme
+- [Architecture scheme](https://github.com/uloureiro/transport-tickets/wiki/Architecture--scheme)
 - Continuous delivery
 
 ## Backlog
