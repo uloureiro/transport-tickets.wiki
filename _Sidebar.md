@@ -8,7 +8,7 @@
 ## Technical stack
 - [Requirements](https://github.com/uloureiro/transport-tickets/wiki/Technical-requirements)
 - [Frontend](https://github.com/uloureiro/transport-tickets/wiki/Frontend)
-- Backend
+- [Backend](https://github.com/uloureiro/transport-tickets/wiki/Backend)
 - Infrastructure
 - Continuous integration
 
