@@ -10,7 +10,7 @@
 - [Frontend](https://github.com/uloureiro/transport-tickets/wiki/Frontend)
 - [Backend](https://github.com/uloureiro/transport-tickets/wiki/Backend)
 - Infrastructure
-- Continuous integration
+- [Continuous integration](https://github.com/uloureiro/transport-tickets/wiki/Continuous-integration)
 
 ## Architecture
 - Architecture scheme
