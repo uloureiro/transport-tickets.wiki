@@ -14,7 +14,7 @@
 
 ## Architecture
 - [Architecture scheme](https://github.com/uloureiro/transport-tickets/wiki/Architecture--scheme)
-- [Continuous delivery](https://github.com/uloureiro/transport-tickets/wiki/Continuous-delivery#wiki-pages-box)
+- [Continuous delivery](https://github.com/uloureiro/transport-tickets/wiki/Continuous-delivery)
 
 ## Backlog
 - [Project](https://github.com/uloureiro/transport-tickets/projects/1)
