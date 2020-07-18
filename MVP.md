@@ -10,3 +10,5 @@
 - Book tickets
 - Issue tickets
 - Show confirmation message
+
+To a full outline on all the application's requirements, please refer to [Requirements outline](https://github.com/uloureiro/transport-tickets/wiki/Requirements-outline).
