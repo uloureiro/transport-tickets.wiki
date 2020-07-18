@@ -9,7 +9,7 @@
 - [Requirements](https://github.com/uloureiro/transport-tickets/wiki/Technical-requirements)
 - [Frontend](https://github.com/uloureiro/transport-tickets/wiki/Frontend)
 - [Backend](https://github.com/uloureiro/transport-tickets/wiki/Backend)
-- [Infrastructure](https://github.com/uloureiro/transport-tickets/wiki/Infrastructurehttps://github.com/uloureiro/transport-tickets/wiki/Infrastructure)
+- [Infrastructure](https://github.com/uloureiro/transport-tickets/wiki/Infrastructure)
 - [Continuous integration](https://github.com/uloureiro/transport-tickets/wiki/Continuous-integration)
 
 ## Architecture
