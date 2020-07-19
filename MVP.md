@@ -8,6 +8,7 @@
 - Inform e-mail to send tickets
 - Process payment
 - Issue tickets
+- Send tickets via e-mail
 - Show confirmation message
 
 To a full outline of all the application's requirements, please refer to [Requirements outline](https://github.com/uloureiro/transport-tickets/wiki/Requirements-outline).
