@@ -1,8 +1,8 @@
-The application should meet some technical requirements in order to achieve the maximum audience as possible along with the support of a secure and compatible browsing experience. 
+The application should meet some technical requirements to achieve the maximum audience as possible along with the support of a secure and compatible browsing experience.
 
 ## Frontend
 
-In order to meet modern web standards, along with secure browsing and strong audience extension, the following browsers should be supported:
+To meet modern web standards, along with secure browsing and strong audience extension, the following browsers should be supported:
 
 - Chrome * / Chrome mobile (iOS/Android) *
 - Firefox * / Firefox mobile (iOS/Android) *
@@ -18,8 +18,12 @@ Thus the frontend technology should be built based on:
 
 ## Backend
 
-In order to meet a high maintainability and flexibility rate, along with technical reliability, security and performance, a modern language capable of handling web requests and operate integrated with other services, supporting a industry standard framework is required.
+To meet a high maintainability and flexibility rate, along with technical reliability, security, and performance, a modern language capable of handling web requests and operate integrated with other services, supporting an industry-standard framework is required.
 
 ## Continuous integration / Continuous delivery
 
-To meet high quality standards, fast delivery and easy management of failures and recovery, the project will require CI/CD technologies.
+To meet high-quality standards, fast delivery, and easy management of failures and recovery, the project will require CI/CD technologies. More about that in [Continuous Integration](https://github.com/uloureiro/transport-tickets/wiki/Continuous-integration) and [Continuous Delivery](https://github.com/uloureiro/transport-tickets/wiki/Continuous-delivery).
+
+## Conteinerization
+
+The development environment will require containerization using [Docker](https://www.docker.com/). Configuring each application's service on containers helps a lot to set a common and easy to manage development environment for all team members, removing the overhead of building heavy virtual machines.
