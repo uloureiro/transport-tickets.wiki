@@ -7,7 +7,6 @@
 - Inform passenger name and age (one passenger at a time)
 - Inform e-mail to send tickets
 - Process payment
-- Book tickets
 - Issue tickets
 - Show confirmation message
 
