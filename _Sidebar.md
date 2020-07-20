@@ -16,6 +16,6 @@
 - [Architecture scheme](https://github.com/uloureiro/transport-tickets/wiki/Architecture--scheme)
 - [Continuous delivery](https://github.com/uloureiro/transport-tickets/wiki/Continuous-delivery)
 
-## Backlog
-- [Project](https://github.com/uloureiro/transport-tickets/projects/1)
+## Project
+- [Project board](https://github.com/uloureiro/transport-tickets/projects/1)
 - [Backlog items](https://github.com/uloureiro/transport-tickets/labels/feature)
